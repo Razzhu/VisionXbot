@@ -1,1 +1,4 @@
-1
+# VisionX AI - Python dependencies
+# Initial development dependencies
+
+numpy
